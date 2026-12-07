@@ -7,8 +7,8 @@
     "close_limit_up",
     "rank_ex_limit_up"
   ],
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "encoding": "UTF-8 BOM",
-  "rows": 5218,
-  "sha256": "9005d77ef298f4b0e4c0bc3bbfacde12d561f3b3b8d86a02fa249c6627414041"
+  "rows": 5220,
+  "sha256": "b563f0ee9b7060716d066e4ab8ee84ae65b2a56bc4c035440b98d7680f21a8c1"
 }
