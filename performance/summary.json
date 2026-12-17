@@ -1,17 +1,17 @@
 {
   "benchmark": "000985.XSHG 1-minute index levels weighted by minute turnover, T+1 to T+2 VWAP proxy",
-  "completed_signal_days": 54,
+  "completed_signal_days": 55,
   "last_cumulative_excess": {
-    "top100": 0.057806920480000024,
-    "top200": 0.05755069651000011,
-    "top30": 0.01820301743000008
+    "top100": 0.05457240123999996,
+    "top200": 0.05527245321999996,
+    "top30": 0.005460028359999924
   },
-  "last_sell_date": "2026-12-15",
-  "last_signal_date_completed": "2026-12-11",
+  "last_sell_date": "2026-12-16",
+  "last_signal_date_completed": "2026-12-14",
   "pending_signal_days": 2,
   "portfolio": "T+1 adjusted VWAP to T+2 adjusted VWAP, equal weight, gross, full TOP200 valid-price days only",
-  "signal_files": 56,
-  "signal_tree_git_oid": "cd0150a485fb28d0b59a79bb260e6921961947af",
+  "signal_files": 57,
+  "signal_tree_git_oid": "74d22e6add294cf7d655dadff7210fa2ad75070b",
   "source": "Git-tracked signals CSV and JSON only",
-  "stock_price_source_latest_date": "2026-12-15"
+  "stock_price_source_latest_date": "2026-12-16"
 }
