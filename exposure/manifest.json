@@ -2,9 +2,9 @@
   "formula": "equal-weight TOP200 mean minus equal-weight full-market mean",
   "industry_count": 30,
   "industry_unit": "percentage points",
-  "latest_signal_date": "2026-12-17",
-  "signal_days": 58,
-  "signal_tree_git_oid": "379dbb2354911c7a79a863401205ea9ecf3abc13",
+  "latest_signal_date": "2026-12-18",
+  "signal_days": 59,
+  "signal_tree_git_oid": "d45b19ddd3bc25903f98890c2f14aec486588ec9",
   "source": "Git-tracked signals and same-day risk snapshots",
   "style_columns": {
     "SIZE": "size",
