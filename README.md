@@ -25,11 +25,14 @@ CSV 编码为 UTF-8 BOM，按 `signal` 降序排列。
 | TOP100 | 57 | -10.49% | -16.10% | +6.70% |
 | TOP200 | 57 | -10.30% | -16.10% | +6.92% |
 
-![TOP30、TOP100、TOP200 累计超额净值](performance/excess_nav.png)
+![TOP30、TOP100、TOP200 按卖出日累计的相对超额收益](performance/excess_nav.png)
 
 ### 逐日超额（bp）
 
-下表展示最近 10 个已结算信号日；1 bp = 0.01 个百分点。
+![逐日超额按信号日对齐，三个组合使用相同刻度](performance/daily_excess.png)
+
+<details>
+<summary>最近 10 个已结算信号日的逐日明细 · 1 bp = 0.01 个百分点</summary>
 
 | 信号日 | 卖出日 | TOP30 | TOP100 | TOP200 |
 |---|---|---:|---:|---:|
@@ -44,7 +47,7 @@ CSV 编码为 UTF-8 BOM，按 `signal` 降序排列。
 | 2026-12-15 | 2026-12-17 | +18.39 | +76.72 | +83.32 |
 | 2026-12-16 | 2026-12-18 | +79.48 | +40.64 | +48.85 |
 
-![TOP30、TOP100、TOP200 逐日超额](performance/daily_excess.png)
+</details>
 
 [完整逐日超额序列](performance/daily_excess.csv) · [逐日收益与完整明细](performance/daily.csv) · [待结算日期](performance/pending.csv) · [000985 指数分钟均价代理](performance/index_000985_vwap_proxy.csv) · [统计摘要](performance/summary.json)
 
@@ -54,25 +57,23 @@ CSV 编码为 UTF-8 BOM，按 `signal` 降序排列。
 <!-- PUBLIC_EXPOSURE_START -->
 ## TOP200 风格与行业暴露
 
-只使用本仓库已发布的 `signals/YYYY-MM-DD.csv`，按剔除当日收盘涨停后的排名取 TOP200；每只股票等权。对比基准是同一信号日风险快照中全部股票的等权均值。截至 **2026-12-18** 共 **59** 个信号日，每日 TOP200 风险覆盖均为 **200/200**。
+截至 **2026-12-18**，共 **59** 个信号日，每期均有 **200/200** 只股票匹配风险数据。取仓库已发布信号剔除收盘涨停后的前 200 只等权，与同日风险快照中的全市场等权组合比较。
 
-风格暴露 = TOP200 风格原始值均值 − 全市场均值。SIZE、midsize、btop、mom、resvol 分别对应规模、中市值、账面市值比、动量、残差波动；各风格原始尺度不同，不直接比较数值大小。
+### 风格均值差
 
-| SIZE | midsize |
-|---|---|
-| ![SIZE 暴露](exposure/style_SIZE.png) | ![midsize 暴露](exposure/style_midsize.png) |
+![TOP200 规模、中市值、账面市值比、动量与残差波动的最新暴露及历史走势](exposure/style_overview.png)
 
-| btop | mom |
-|---|---|
-| ![btop 暴露](exposure/style_btop.png) | ![mom 暴露](exposure/style_mom.png) |
+各风格以原始单位展示，纵轴刻度独立。单项图中可查看组合均值和全市场均值。
 
-![resvol 暴露](exposure/style_resvol.png)
+[规模 SIZE](exposure/style_SIZE.png) · [中市值 midsize](exposure/style_midsize.png) · [账面市值比 btop](exposure/style_btop.png) · [动量 mom](exposure/style_mom.png) · [残差波动 resvol](exposure/style_resvol.png)
 
-行业暴露 = TOP200 行业占比 − 全市场行业占比，单位为**百分点**。热力图展示全部 30 个行业及其逐日变化，条形图突出最新一期的偏离两端。
+### 行业配置
 
-![全部行业时序热力图](exposure/industry_heatmap.png)
+行业偏离为 TOP200 行业占比减全市场行业占比，单位为**百分点**。下图列出偏离最高与最低的各 8 个行业，热力图保留全部 30 个行业。
 
-![最新行业偏离](exposure/industry_latest.png)
+![最新一期的 TOP200 行业占比、全市场占比和偏离](exposure/industry_latest.png)
+
+![全部 30 个行业的逐日偏离，按最新偏离降序排列](exposure/industry_heatmap.png)
 
 [单页图表总览](exposure/index.html) · [风格逐日数据](exposure/styles_daily.csv) · [行业逐日数据](exposure/industries_daily.csv) · [覆盖核对](exposure/coverage.csv) · [来源摘要](exposure/manifest.json)
 
