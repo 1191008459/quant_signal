@@ -1,0 +1,14 @@
+{
+  "columns": [
+    "rank_all",
+    "date",
+    "code",
+    "signal",
+    "close_limit_up",
+    "rank_ex_limit_up"
+  ],
+  "date": "2026-12-24",
+  "encoding": "UTF-8 BOM",
+  "rows": 5213,
+  "sha256": "346df3d5ca498527514349e79c4148359abc3bbb3c66cfda71d351bb6374ce50"
+}
